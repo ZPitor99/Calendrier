@@ -17,8 +17,8 @@ public class ClientApplication extends Application {
         stage.setScene(scene);
         stage.setTitle("Calendrier Théatre");
         stage.setResizable(true);
-        File css = new File("css" + File.separator + "style.css");
-        scene.getStylesheets().add(css.toURI().toString());
+        String css = getClass().getResource("/css/style.css").toExternalForm();
+        scene.getStylesheets().add(css);
         stage.getIcons().add(new Image(Objects.requireNonNull(getClass().getResourceAsStream("/logo.png"))));
         stage.centerOnScreen();
         stage.show();

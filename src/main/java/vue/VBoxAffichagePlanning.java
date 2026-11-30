@@ -103,9 +103,6 @@ public class VBoxAffichagePlanning extends VBox {
         tableDesReservations.setPrefSize(500, 400);
         tableDesReservations.setEditable(true);
         this.getChildren().addAll(tableDesReservations);
-
-        // Test au lancement
-        tableDesReservations.getItems().add(new Reservation(new DateCalendrier(), new PlageHoraire(new Horaire(19, 30), new Horaire(21, 45)), "McBeth", "Balcon"));
     }
 
     /**
